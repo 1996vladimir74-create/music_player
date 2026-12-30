@@ -29,7 +29,7 @@ ENCODER_STEPS_PER_DETENT = 4
 # Motor / LEDs
 MOTOR_PIN = 16         # D0 / GPIO16 -> HW-532 / LR7843 control input
 LED_DATA_PIN = 2       # D4 / GPIO2 -> WS2812 DATA
-LED_COUNT = 8
+LED_COUNT = 24
 
 # Two large buttons through the approved analog ladder
 BUTTON_ADC_PIN = 0     # A0 / ADC0
