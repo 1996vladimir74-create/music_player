@@ -43,7 +43,7 @@
 - microSD 16/32 GB FAT32
 - GA12-N20 3–6 V, около 70 RPM
 - HW-532 / LR7843 logic-level MOSFET module
-- WS2812B 8 LED ring
+- WS2812B 24 LED ring
 - 4 Ω 3 W passive speaker
 - LX-LCBST V1292 USB-C charger + boost module (по описанию продавца: зарядка TP4056 + повышающий MT3608), выход **обязательно выставить на 5,0 В** подстроечным резистором до подключения нагрузки
 - 3.7 V 2000 mAh ZLPBEES battery
